@@ -9,6 +9,7 @@
 * [Changelog](#changelog)
   * [v0.1.0 (2026-07-10)](#v010--2026-07-10-)
   * [v0.1.1 (2026-07-15)](#v011--2026-07-15-)
+  * [v0.2.0 (2026-09-01)](#v020--2026-09-01-)
 <!-- TOC -->
 
 </details>
@@ -26,3 +27,10 @@
 - Add dynamic quadrature encoder configuration (set, get, response) messages.
     - Bump following message IDs accordingly.
     - Update docs accordingly.
+
+---
+
+## [v0.2.0 (2026-09-01)](https://github.com/scalpelspace/mc_stepper_driver/releases/tag/v0.2.0)
+
+- Update `can_driver` to tagged version v0.6.0.
+- Minor cleanup for `README.md`.
