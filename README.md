@@ -10,13 +10,13 @@ the [`mc_brushed`](https://github.com/scalpelspace/mc_brushed) firmware.
 
 <!-- TOC -->
 * [mc_brushed_driver](#mc_brushed_driver)
-  * [1 Overview](#1-overview)
-  * [2 CAN Bus Drivers](#2-can-bus-drivers)
-  * [3 CAN Bus Messages](#3-can-bus-messages)
-    * [3.1 Message Table](#31-message-table)
-    * [3.2 Muxed Setpoint (`command_brushed`)](#32-muxed-setpoint-command_brushed)
-    * [3.3 Muxed PID Gains (`controls_config_*`)](#33-muxed-pid-gains-controls_config_)
-    * [3.4 Encoder Configuration (`encoder_config_*`)](#34-encoder-configuration-encoder_config_)
+    * [1 Overview](#1-overview)
+    * [2 CAN Bus Drivers](#2-can-bus-drivers)
+    * [3 CAN Bus Messages](#3-can-bus-messages)
+        * [3.1 Message Table](#31-message-table)
+        * [3.2 Muxed Setpoint (`command_brushed`)](#32-muxed-setpoint-command_brushed)
+        * [3.3 Muxed PID Gains (`controls_config_*`)](#33-muxed-pid-gains-controls_config_)
+        * [3.4 Encoder Configuration (`encoder_config_*`)](#34-encoder-configuration-encoder_config_)
 <!-- TOC -->
 
 </details>
