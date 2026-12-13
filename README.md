@@ -77,10 +77,10 @@ Brushed, **RX** = received by MC Brushed.
 |         0x160 | `encoder_config_response`  |   4 | TX        | Response to `encoder_config_get`.                                                                                                                   |
 |         0x180 | `datetime_set`             |   7 | RX        | Set the RTC date and time.                                                                                                                          |
 |         0x1A0 | `datetime_get`             |   0 | RX        | Request the RTC date and time.                                                                                                                      |
-|         0x1C0 | `datetime_get_response`    |   7 | TX        | Response to `datetime_get`.                                                                                                                         |
+|         0x1C0 | `datetime_response`    |   7 | TX        | Response to `datetime_get`.                                                                                                                         |
 |         0x1E0 | `rgb_led_set`              |   3 | RX        | Set the on-board RGB LED colour.                                                                                                                    |
 |         0x3C0 | `version_get`              |   0 | RX        | Request the firmware version.                                                                                                                       |
-|         0x3E0 | `version_get_response`     |   4 | TX        | Response to `version_get`: major, minor, patch and identifier.                                                                                      |
+|         0x3E0 | `version_response`     |   4 | TX        | Response to `version_get`: major, minor, patch and identifier.                                                                                      |
 
 ### 3.2 Muxed Setpoint (`command_brushed`)
 
