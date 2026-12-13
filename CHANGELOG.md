@@ -42,3 +42,4 @@
 
 - Update `can_driver` to tagged version v0.7.0.
 - Cleanup minor formatting for `README.md`.
+- Correct DBC message name format from `..._get_response` to `..._response`.

@@ -126,7 +126,7 @@ BO_ 384 datetime_set: 7 COMMANDER
 
 BO_ 416 datetime_get: 0 REQUESTER
 
-BO_ 448 datetime_get_response: 7 MC_BRUSHED
+BO_ 448 datetime_response: 7 MC_BRUSHED
  SG_ year : 0|8@1+ (1,0) [0|99] "year"  REQUESTER
  SG_ month : 8|8@1+ (1,0) [1|12] "month"  REQUESTER
  SG_ date : 16|8@1+ (1,0) [1|31] "day"  REQUESTER
@@ -142,7 +142,7 @@ BO_ 480 rgb_led_set: 3 REQUESTER
 
 BO_ 960 version_get: 0 REQUESTER
 
-BO_ 992 version_get_response: 4 MC_BRUSHED
+BO_ 992 version_response: 4 MC_BRUSHED
  SG_ version_major : 0|8@1+ (1,0) [0|255] "major"  REQUESTER
  SG_ version_minor : 8|8@1+ (1,0) [0|255] "minor"  REQUESTER
  SG_ version_patch : 16|8@1+ (1,0) [0|255] "patch"  REQUESTER
