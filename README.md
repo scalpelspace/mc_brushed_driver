@@ -64,7 +64,7 @@ Brushed, **RX** = received by MC Brushed.
 
 | Base ID (hex) | Message                    | DLC | Direction | Description                                                                                                                                         |
 |--------------:|----------------------------|----:|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-|          0x20 | `state`                    |   4 | TX        | Periodic system state, fault byte and DRV8873S fault/diag registers.                                                                                |
+|          0x20 | `state`                    |   5 | TX        | Periodic system state, MCU temperature, fault byte and DRV8873S fault/diag registers.                                                               |
 |          0x40 | `command_brushed`          |   6 | RX        | Control mode, enable, clear faults and muxed setpoint (see [3.2 Muxed Setpoint (`command_brushed`)](#32-muxed-setpoint-command_brushed)).           |
 |          0x60 | `command_brushed_zero`     |   1 | RX        | Software zero of the position reference.                                                                                                            |
 |          0x80 | `sensor`                   |   8 | TX        | IPROPI current sense count, encoder raw count and unwrapped position.                                                                               |

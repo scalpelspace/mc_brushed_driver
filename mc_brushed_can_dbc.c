@@ -10,7 +10,7 @@
 
 /** Private variables. ********************************************************/
 
-static const can_signal_t state_signals[4] = {
+static const can_signal_t state_signals[5] = {
     {
         .name = "system_state",
         .start_bit = 0,
@@ -25,20 +25,20 @@ static const can_signal_t state_signals[4] = {
         .mux_value = 0,
     },
     {
-        .name = "fault",
+        .name = "mcu_temperature",
         .start_bit = 8,
         .bit_length = 8,
         .byte_order = CAN_LITTLE_ENDIAN,
         .is_signed = false,
         .scale = 1.0f,
-        .offset = 0.0f,
-        .min_value = 0.0f,
-        .max_value = 255.0f,
+        .offset = -40.0f,
+        .min_value = -40.0f,
+        .max_value = 215.0f,
         .mux_role = CAN_MUX_NONE,
         .mux_value = 0,
     },
     {
-        .name = "drv8873s_fault_reg",
+        .name = "fault",
         .start_bit = 16,
         .bit_length = 8,
         .byte_order = CAN_LITTLE_ENDIAN,
@@ -51,8 +51,21 @@ static const can_signal_t state_signals[4] = {
         .mux_value = 0,
     },
     {
-        .name = "drv8873s_diag_reg",
+        .name = "drv8873s_fault_reg",
         .start_bit = 24,
+        .bit_length = 8,
+        .byte_order = CAN_LITTLE_ENDIAN,
+        .is_signed = false,
+        .scale = 1.0f,
+        .offset = 0.0f,
+        .min_value = 0.0f,
+        .max_value = 255.0f,
+        .mux_role = CAN_MUX_NONE,
+        .mux_value = 0,
+    },
+    {
+        .name = "drv8873s_diag_reg",
+        .start_bit = 32,
         .bit_length = 8,
         .byte_order = CAN_LITTLE_ENDIAN,
         .is_signed = false,
@@ -1076,11 +1089,11 @@ const can_message_t dbc_messages[] = {
         .name = "state",
         .message_id = 32,
         .id_mask = 0xFFFFFFFF,
-        .dlc = 4,
+        .dlc = 5,
         .rx_handler = 0, // (can_rx_handler_t)my_rx_handler_func,
         .tx_handler = 0, // (can_tx_handler_t)my_tx_handler_func,
         .signals = state_signals,
-        .signal_count = 4,
+        .signal_count = 5,
     },
     {
         .name = "command_brushed",

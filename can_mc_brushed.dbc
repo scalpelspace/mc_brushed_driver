@@ -36,11 +36,12 @@ BS_:
 BU_: MC_BRUSHED LISTENER COMMANDER REQUESTER
 
 
-BO_ 32 state: 4 MC_BRUSHED
+BO_ 32 state: 5 MC_BRUSHED
  SG_ system_state : 0|8@1+ (1,0) [0|255] ""  LISTENER
- SG_ fault : 8|8@1+ (1,0) [0|255] ""  LISTENER
- SG_ drv8873s_fault_reg : 16|8@1+ (1,0) [0|255] ""  LISTENER
- SG_ drv8873s_diag_reg : 24|8@1+ (1,0) [0|255] ""  LISTENER
+ SG_ mcu_temperature : 8|8@1+ (1,-40) [-40|215] "degC"  LISTENER
+ SG_ fault : 16|8@1+ (1,0) [0|255] ""  LISTENER
+ SG_ drv8873s_fault_reg : 24|8@1+ (1,0) [0|255] ""  LISTENER
+ SG_ drv8873s_diag_reg : 32|8@1+ (1,0) [0|255] ""  LISTENER
 
 BO_ 64 command_brushed: 6 COMMANDER
  SG_ node_id : 0|8@1+ (1,0) [0|255] ""  MC_BRUSHED
