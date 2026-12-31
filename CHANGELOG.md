@@ -11,7 +11,7 @@
     * [v0.1.1 (2026-07-15)](#v011--2026-07-15-)
     * [v0.2.0 (2026-09-01)](#v020--2026-09-01-)
     * [v0.3.0 (2026-12-13)](#v030--2026-12-13-)
-    * [v0.4.0 (TBD)](#v040--tbd-)
+    * [v0.4.0 (2026-12-31)](#v040--2026-12-31-)
 <!-- TOC -->
 
 </details>
@@ -47,7 +47,7 @@
 
 ---
 
-## [v0.4.0 (TBD)](https://github.com/scalpelspace/mc_brushed_driver/releases/tag/v0.4.0)
+## [v0.4.0 (2026-12-31)](https://github.com/scalpelspace/mc_brushed_driver/releases/tag/v0.4.0)
 
 - Add `mcu_temperature` to the `state` message.
     - Breaking change: DLC increases from 4 to 5 and the `fault`,
