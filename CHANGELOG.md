@@ -12,6 +12,7 @@
     * [v0.2.0 (2026-09-01)](#v020--2026-09-01-)
     * [v0.3.0 (2026-12-13)](#v030--2026-12-13-)
     * [v0.4.0 (2026-12-31)](#v040--2026-12-31-)
+    * [v0.4.1 (2027-01-02)](#v041--2027-01-02-)
 <!-- TOC -->
 
 </details>
@@ -53,3 +54,9 @@
     - Breaking change: DLC increases from 4 to 5 and the `fault`,
       `drv8873s_fault_reg` and `drv8873s_diag_reg` signals shift by 1 byte.
     - Update docs accordingly.
+
+---
+
+## [v0.4.1 (2027-01-02)](https://github.com/scalpelspace/mc_brushed_driver/releases/tag/v0.4.1)
+
+- Update `can_driver` to tagged version v0.7.1.
